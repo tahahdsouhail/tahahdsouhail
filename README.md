@@ -1,5 +1,7 @@
 # Taha Souhail Haddaoui
 
+**[Research portfolio](https://tahahdsouhail.github.io/research/)** · [Academic CV (PDF)](https://tahahdsouhail.github.io/research/Haddaoui_Research_CV.pdf) · [Portfolio (PDF)](https://tahahdsouhail.github.io/research/Haddaoui_Research_Portfolio.pdf)
+
 I’m an automation and reliability engineer in Oran, Algeria, with a master’s in Automation and Industrial Computing from USTO-MB. I’m seeking research positions in **robot control and perception**.
 
 My industrial background includes equipment troubleshooting, Siemens PLCs and WinCC. My research asks how a controller should respond when an actuator reaches its limit or a camera cannot distinguish two different states.
