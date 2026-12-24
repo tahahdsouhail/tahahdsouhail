@@ -1,183 +1,35 @@
-# 👋 Hey, I'm Taha Souhail Haddaoui
+# Taha Souhail Haddaoui
 
-### ⚙️ Automation Engineer | 🤖 AI Explorer | 🧠 Human-Centered Technology Enthusiast
+I’m an automation and reliability engineer in Oran, Algeria, with a master’s in Automation and Industrial Computing from USTO-MB. I’m seeking research positions in **robot control and perception**.
 
-> "Sometimes science is more about asking the right questions than having all the answers."
-> — Probably Rick Sanchez (after ignoring 47 safety protocols)
+My industrial background includes equipment troubleshooting, Siemens PLCs and WinCC. My research asks how a controller should respond when an actuator reaches its limit or a camera cannot distinguish two different states.
 
----
+## Selected research projects
 
-## 🧬 Who am I?
+### [Furuta pendulum control](https://github.com/tahahdsouhail/furuta-gp-mpc)
 
-I'm an Automation & Reliability Engineer interested in the strange intersection between:
+**MATLAB · Simulink · Gaussian processes · Model predictive control**
 
-⚙️ Machines  
-🤖 Artificial Intelligence  
-🧠 Human behavior  
-🌍 Industry 4.0  
-🚀 The future of human-machine interaction  
+I compared two input models for a rotary pendulum. On the same eight-second simulated trajectory, the direct-voltage controller reached the motor limit on **400 of 400 commands**. The gain-scaled controller stayed within the limit on every step and tracked the arm reference with **0.1753 rad RMSE**.
 
-My background is industrial automation, but my curiosity goes beyond factories.
+[Compare the controllers](https://github.com/tahahdsouhail/furuta-gp-mpc#what-changed-in-the-model) · [Original plots](https://github.com/tahahdsouhail/furuta-gp-mpc/tree/main/figures) · [Simulation records](https://github.com/tahahdsouhail/furuta-gp-mpc/tree/main/results)
 
-I like understanding how systems work:
+### [Visual inverse kinematics for a soft arm](https://github.com/tahahdsouhail/soft-arm-visual-ik)
 
-- How machines make decisions ⚙️
-- How humans interact with technology 🧠
-- How AI can augment human abilities 🤖
-- How automation can improve real-world problems 🌍
+**MATLAB · Continuum robotics · Convolutional neural networks**
 
-Basically:
+I built a six-input arm simulation and tested image-based feedback. Two poses with tip heights **90 mm apart** produced identical top views. The saved geometry and images show why a perfect pixel match can still leave a positioning error.
 
-**I teach machines to understand systems... while trying to understand humans myself.**
+[Inspect the two poses](https://github.com/tahahdsouhail/soft-arm-visual-ik#what-the-camera-sees) · [Arm model](https://github.com/tahahdsouhail/soft-arm-visual-ik/blob/main/matlab/arm_static_forward_step2_tuned.m) · [Closed-loop experiments](https://github.com/tahahdsouhail/soft-arm-visual-ik/tree/main/matlab/step8_experiments)
 
-(Still waiting for my portal gun. 🔫🌀)
+### [ZEUS adaptive tutoring](https://github.com/tahahdsouhail/zeus-adaptive-tutoring)
+
+**Python · Knowledge tracing · Sequential decision-making**
+
+For my master’s project, I built an adaptive tutor and compared five task-selection policies. Across five simulation seeds, consistently assigning harder tasks yielded the most checkpoint passes. Consistently assigning easier tasks yielded the largest simulated mastery gain.
+
+[Task selection](https://github.com/tahahdsouhail/zeus-adaptive-tutoring/blob/main/src/bloom_policy_6_1.py#L147) · [System diagram](https://github.com/tahahdsouhail/zeus-adaptive-tutoring/blob/main/figures/high%20level%20architecture.png) · [Benchmark results](https://github.com/tahahdsouhail/zeus-adaptive-tutoring#what-the-recorded-runs-show)
 
 ---
 
-# 🏭 Engineering Background
-
-My foundation comes from industrial automation and reliability engineering.
-
-I have experience with:
-
-🔧 Industrial troubleshooting  
-⚙️ Automation systems  
-📊 Equipment reliability  
-🛠️ Maintenance optimization  
-🔍 Root Cause Analysis  
-📈 Continuous improvement  
-
-Industrial technologies:
-
-
-Siemens PLC
-├── S7-1200
-├── S7-1500
-└── S7-300
-
-Automation
-├── TIA Portal
-├── STEP 7
-├── WinCC
-└── Industrial Networks
-
-
----
-
-# 🤖 My AI Journey
-
-Currently exploring:
-
-🧠 Machine Learning  
-👁️ Computer Vision  
-📊 Data Analysis  
-🤖 Intelligent Agents  
-🔗 Human-AI Interaction  
-
-My philosophy:
-
-> AI should not only replace repetitive tasks.
->
-> It should help humans think better, learn faster, and create more.
-
-Because creating another calculator with a fancy name is not exactly the future. 😅
-
----
-
-# ⚡ Zeus Project 🌀
-
-## A personal exploration of Human + AI integration
-
-**Zeus** is a long-term concept/project exploring:
-
-⚡ Artificial Intelligence  
-🧠 Human behavior understanding  
-👤 Personal assistance  
-🌐 Intelligent environments  
-⚙️ Automation  
-
-The idea:
-
-What happens when AI moves from being just a tool...
-
-to becoming a system that understands context, preferences, and human needs?
-
-Not trying to build Skynet. 🤖
-
-(At least that's what I would say if I was an AI pretending not to be Skynet.)
-
----
-
-# 🧪 Current Experiments
-
-## 🤖 Artificial Intelligence
-
-Working on:
-
-- Machine Learning fundamentals
-- AI models
-- Data-driven systems
-- Human-centered AI concepts
-
-
-## ⚙️ Automation
-
-Building knowledge around:
-
-- PLC systems
-- Industrial control
-- Smart manufacturing
-- Industry 4.0
-
-
-## 💻 Software Engineering
-
-Learning:
-
-- Python 🐍
-- Git & GitHub
-- Linux 🐧
-- APIs
-- Docker 🐳
-- MLOps
-
----
-
-# 🛠️ Tech Stack
-
-## Languages
-
-🐍 Python  
-💻 C/C++ (learning)  
-📊 SQL (learning)
-
-
-## AI / Data
-
-🤖 Machine Learning  
-📈 Data Analysis  
-👁️ Computer Vision  
-
-
-## Industrial
-
-⚙️ Siemens Automation  
-🏭 SCADA  
-🔌 Industrial Networks  
-🛠️ Control Systems
-
-
-## Development Tools
-
-🐙 Git/GitHub  
-🐧 Linux  
-🐳 Docker  
-
----
-
-# 📂 Projects
-
-## 🌀 Zeus
-Human-AI interaction and intelligent assistant concepts.
-
-Status:
+The robotics projects reproduce published methods as coursework. Each repository includes the implementation, original figures, saved results and limitations of the simulation.
