@@ -24,7 +24,7 @@ I built a six-input arm simulation and tested image-based feedback. Two poses wi
 
 [Inspect the two poses](https://github.com/tahahdsouhail/soft-arm-visual-ik#what-the-camera-sees) · [Arm model](https://github.com/tahahdsouhail/soft-arm-visual-ik/blob/main/matlab/arm_static_forward_step2_tuned.m) · [Closed-loop experiments](https://github.com/tahahdsouhail/soft-arm-visual-ik/tree/main/matlab/step8_experiments)
 
-### [ZEUS adaptive tutoring](https://github.com/tahahdsouhail/zeus-adaptive-tutoring)
+### [Multimodal intelligent tutoring system](https://github.com/tahahdsouhail/zeus-adaptive-tutoring)
 
 **Python · Knowledge tracing · Sequential decision-making**
 
