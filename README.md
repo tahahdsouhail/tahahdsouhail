@@ -2,11 +2,24 @@
 
 **[Research portfolio](https://tahahdsouhail.github.io/research/)** · [Academic CV (PDF)](https://tahahdsouhail.github.io/research/Haddaoui_Research_CV.pdf) · [Portfolio (PDF)](https://tahahdsouhail.github.io/research/Haddaoui_Research_Portfolio.pdf)
 
-I’m an automation and control engineer in Oran, Algeria, with a master’s in Automation and Industrial Computing from USTO-MB. I’m seeking research positions in **robot control and perception**.
+I’m an automation and control engineer in Oran, Algeria, with a master’s in Automation and Industrial Computing from USTO-MB. I’m looking for research opportunities in **adaptive learning, robotics and control**. My work asks how a system should respond when the measurements it receives tell only part of the story.
 
-My industrial background includes equipment troubleshooting, Siemens PLCs and WinCC. My research asks how a controller should respond when an actuator reaches its limit or a camera cannot distinguish two different states.
+## [Multimodal Adaptive Intelligent Tutoring System](https://github.com/tahahdsouhail/multimodal-adaptive-intelligent-tutoring-system)
 
-## Selected research projects
+For my master’s thesis, I built a tutor that adapts its explanations and task difficulty as a lesson unfolds. It combines facial movement relative to a personal baseline with assessed answers, a concept map and a history of mastery. A sustained cue of confusion can request a clearer explanation. The learner’s next answer gives the tutor fresh evidence about understanding.
+
+[Facial cues](https://github.com/tahahdsouhail/multimodal-adaptive-intelligent-tutoring-system/blob/main/src/lyssa_6_1.py#L611) · [How the lesson changes](https://github.com/tahahdsouhail/multimodal-adaptive-intelligent-tutoring-system/blob/main/src/kindergarden_6_1.py#L1742) · [Knowledge tracing](https://github.com/tahahdsouhail/multimodal-adaptive-intelligent-tutoring-system/blob/main/src/knowledge_tracing_6_1.py) · [System architecture](https://github.com/tahahdsouhail/multimodal-adaptive-intelligent-tutoring-system#system-architecture)
+
+[![Original Fourier analysis curriculum with concepts and connections](https://raw.githubusercontent.com/tahahdsouhail/multimodal-adaptive-intelligent-tutoring-system/main/figures/map.png)](https://github.com/tahahdsouhail/multimodal-adaptive-intelligent-tutoring-system/blob/main/figures/map.png)
+
+*The Fourier analysis curriculum in my tutor. Each node is a concept the learner can explore.*
+
+| Learning tools I built | What to inspect |
+| --- | --- |
+| [Knowledge graph extraction](https://github.com/tahahdsouhail/knowledge-graph-extraction) | [Four concept networks](https://github.com/tahahdsouhail/knowledge-graph-extraction#four-original-exports) with named relations and similarity links, from a 12-node example to a 341-node graph. |
+| [Worked-example extraction](https://github.com/tahahdsouhail/worked-example-extraction) | How problems, solution steps and practice items are tied to theory concepts and sources. |
+
+## Robot control and perception
 
 ### [Furuta pendulum control](https://github.com/tahahdsouhail/furuta-gp-mpc)
 
@@ -24,14 +37,16 @@ I built a six-input arm simulation and tested image-based feedback. Two poses wi
 
 [Inspect the two poses](https://github.com/tahahdsouhail/soft-arm-visual-ik#what-the-camera-sees) · [Arm model](https://github.com/tahahdsouhail/soft-arm-visual-ik/blob/main/matlab/arm_static_forward_step2_tuned.m) · [Closed-loop experiments](https://github.com/tahahdsouhail/soft-arm-visual-ik/tree/main/matlab/step8_experiments)
 
-### [Multimodal intelligent tutoring system](https://github.com/tahahdsouhail/zeus-adaptive-tutoring)
+These two studies reproduce published methods as coursework.
 
-**Python · Knowledge tracing · Sequential decision-making**
+## Engineering projects
 
-For my master’s project, I built an adaptive tutor and compared five task-selection policies. Across five simulation seeds, consistently assigning harder tasks yielded the most checkpoint passes. Consistently assigning easier tasks yielded the largest simulated mastery gain.
+| Project | Focus |
+| --- | --- |
+| [PUMA 560 trajectory planning](https://github.com/tahahdsouhail/puma-560-trajectory-planning) | Joint and Cartesian interpolation for a six-axis robot. |
+| [Hexapod kinematics](https://github.com/tahahdsouhail/hexapod-kinematics) | Leg Jacobians and body motion under three support contacts. |
+| [Balance control in MuJoCo](https://github.com/tahahdsouhail/mujoco-balance-control) | Feedback prototypes for a biped, a bicycle robot and a pendulum. |
+| [Gaussian process control in MuJoCo](https://github.com/tahahdsouhail/furuta-mujoco-gpmpc) | Python training pipeline and the time required to solve each control update. |
+| [Embedded control and digital logic](https://github.com/tahahdsouhail/embedded-control-projects) | A six-servo circuit, Arduino firmware and a two-door Verilog model. |
 
-[Task selection](https://github.com/tahahdsouhail/zeus-adaptive-tutoring/blob/main/src/bloom_policy_6_1.py#L147) · [System diagram](https://github.com/tahahdsouhail/zeus-adaptive-tutoring/blob/main/figures/high%20level%20architecture.png) · [Benchmark results](https://github.com/tahahdsouhail/zeus-adaptive-tutoring#what-the-recorded-runs-show)
-
----
-
-The robotics projects reproduce published methods as coursework. Each repository includes the implementation, original figures, saved results and limitations of the simulation.
+My industrial experience includes steelmaking automation, instrumentation, Siemens PLCs and WinCC.
